@@ -1,1 +1,1 @@
-# sdd-sample
+# SDDサンプル
